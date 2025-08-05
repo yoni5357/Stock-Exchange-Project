@@ -1,0 +1,31 @@
+#main-container{
+    width: 60%;
+    height: 100%;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+}
+
+#search-container {
+    position:relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#search-container >input  {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.result-container{
+    position:absolute;
+    bottom:0;
+    left:0;
+}
+
